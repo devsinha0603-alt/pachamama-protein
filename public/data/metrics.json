@@ -1,0 +1,27 @@
+{
+  "brands_analyzed": 10,
+  "analysis_date": "June 2026",
+  "avg_price_per_kg": 2014,
+  "min_price": {
+    "value": 1398,
+    "brand": "Yogabar"
+  },
+  "max_price": {
+    "value": 2650,
+    "brand": "Whole Truth"
+  },
+  "most_common_protein": "Pea protein",
+  "most_common_protein_count": 9,
+  "most_common_sweetener": "Monk fruit",
+  "most_common_sweetener_count": 5,
+  "pea_rice_count": 6,
+  "digestive_enzymes_count": 7,
+  "probiotics_count": 2,
+  "monk_fruit_count": 5,
+  "stevia_count": 4,
+  "sucralose_count": 2,
+  "certified_count": 5,
+  "premium_count": 4,
+  "value_count": 3,
+  "whitespace_count": 5
+}

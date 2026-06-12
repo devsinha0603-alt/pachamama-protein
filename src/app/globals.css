@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Geist', system-ui, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, monospace;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-sans);
+  background: #F6F2EA;
+  color: #1A1815;
+  -webkit-font-smoothing: antialiased;
+}
+
+html.dark body { background: #0E0E0C; color: #F2EEE5; }
+
+::selection { background: #B5503C; color: #FBF8F1; }
+
+/* Three type treatments only */
+.display { font-family: var(--font-display); letter-spacing: -0.035em; line-height: 0.95; }
+.num { font-family: var(--font-mono); font-feature-settings: 'tnum'; }
+.label { font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.14em; font-weight: 500; }
+
+/* Rules instead of boxes */
+.rule { border-top: 1px solid #D9D2C4; }
+html.dark .rule { border-top-color: #2A2723; }
+.rule-b { border-bottom: 1px solid #D9D2C4; }
+html.dark .rule-b { border-bottom-color: #2A2723; }
+
+/* Minimal card — used sparingly */
+.card {
+  background: #FBF8F1;
+  border: 1px solid #D9D2C4;
+}
+html.dark .card { background: #161513; border-color: #2A2723; }
+
+/* Single animation — page load only */
+@keyframes enter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.animate-enter { animation: enter 500ms ease-out both; }
+
+/* Focus */
+*:focus-visible { outline: 2px solid #B5503C; outline-offset: 3px; }
+
+@media print { .no-print { display: none; } }

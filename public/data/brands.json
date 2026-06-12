@@ -1,0 +1,695 @@
+[
+  {
+    "id": "whole-truth",
+    "name": "Whole Truth",
+    "product": "Plant Protein Isolate Double Cocoa 1kg",
+    "website": "https://thewholetruthfoods.com/categories/plant-protein-powders",
+    "price_inr": 2650,
+    "pack_g": 1000,
+    "price_per_kg": 2650,
+    "serving_g": 38.0,
+    "protein_g": 25.0,
+    "protein_source": "Pea Protein Isolate + Brown Rice Protein",
+    "sweetener": "Dates + Monk Fruit",
+    "flavors": [
+      "Double Cocoa",
+      "Pista Badaam"
+    ],
+    "positioning": "Clean-label plant protein with real ingredients, no added sugar or artificial sweeteners",
+    "ingredient_count": 6,
+    "full_ingredients": [
+      "Golden Pea Protein Isolate (51.8%)",
+      "Brown Rice Protein Isolate (22.2%)",
+      "Cocoa Powder (20.0%)",
+      "Date Powder (4.7%)",
+      "Monk Fruit (0.9%)",
+      "Bromelain (0.4%)"
+    ],
+    "top_ingredients": [
+      "Golden Pea Protein Isolate",
+      "Brown Rice Protein Isolate",
+      "Cocoa Powder",
+      "Date Powder",
+      "Monk Fruit"
+    ],
+    "certifications": [],
+    "key_claims": [
+      "100% Clean Plant Protein",
+      "25g protein per scoop",
+      "Sweetened with dates",
+      "Less than 1% Bromelain for digestion",
+      "No added sugar",
+      "No artificial sweeteners",
+      "No artificial flavours",
+      "No amino spiking",
+      "Vegan",
+      "Gluten-free"
+    ],
+    "digestive_enzymes": true,
+    "probiotics": false,
+    "bcaa_claim": null,
+    "eaa_claim": null,
+    "added_vitamins": false,
+    "sugar_free": true,
+    "artificial_sweetener_free": true,
+    "cluster": "Clean Premium",
+    "strengths": [
+      "Six-ingredient formulation with on-pack percentage disclosure",
+      "Strongest brand storytelling in the set",
+      "Premium price tolerance achieved without certifications"
+    ],
+    "weaknesses": [
+      "No publicly displayed third-party certifications",
+      "Only two flavour variants",
+      "Highest price/kg with no functional add-ons"
+    ]
+  },
+  {
+    "id": "origin-nutrition",
+    "name": "Origin Nutrition",
+    "product": "Daily Plant Protein - Chocolate Fudge (Pouch)",
+    "website": "https://originnutrition.in/products/origin-vegan-plant-protein-powder-chocolate-1",
+    "price_inr": 1919,
+    "pack_g": 816,
+    "price_per_kg": 2352,
+    "serving_g": 40.8,
+    "protein_g": 25.0,
+    "protein_source": "Canadian Golden Pea + Organic Pumpkin Seed",
+    "sweetener": "Stevia + Monk Fruit",
+    "flavors": [
+      "Chocolate Fudge",
+      "Filter Coffee",
+      "Strawberry Delight",
+      "Creamy Vanilla",
+      "Mango Mania",
+      "Classic Unflavoured",
+      "Mocha",
+      "Malai Kulfi"
+    ],
+    "positioning": "Clean, allergen-free plant protein with digestive enzymes for everyday nutrition",
+    "ingredient_count": 8,
+    "full_ingredients": [
+      "Vegan Protein Blend (Pea Protein & Organic Pumpkin Seed Protein)",
+      "Cocoa",
+      "Natural Flavours",
+      "Coconut Milk Powder",
+      "Stevia",
+      "Salt",
+      "Digestive Enzyme Blend (Amylase, Protease, Lipase, Cellulase, Lactase)",
+      "Monkfruit"
+    ],
+    "top_ingredients": [
+      "Vegan Protein Blend (Pea Protein & Organic Pumpkin Seed Protein)",
+      "Cocoa",
+      "Natural Flavours",
+      "Coconut Milk Powder",
+      "Stevia"
+    ],
+    "certifications": [
+      "FSSAI",
+      "ISO",
+      "GMP",
+      "Informed Choice",
+      "Protein Content Tested",
+      "Heavy Metals Tested"
+    ],
+    "key_claims": [
+      "25g protein per serving",
+      "All 9 essential amino acids",
+      "100% allergen-free",
+      "Includes digestive enzymes for gut health",
+      "4.5g naturally-occurring BCAAs per serving"
+    ],
+    "digestive_enzymes": true,
+    "probiotics": false,
+    "bcaa_claim": "4.5g naturally-occurring BCAAs per serving",
+    "eaa_claim": null,
+    "added_vitamins": false,
+    "sugar_free": true,
+    "artificial_sweetener_free": true,
+    "cluster": "Clean Premium",
+    "strengths": [
+      "Most certifications displayed (6) of any brand",
+      "Allergen-free formulation with digestive enzymes",
+      "Multi-sweetener premium signal (stevia + monk fruit)"
+    ],
+    "weaknesses": [
+      "No probiotic or novel protein hook",
+      "Smaller pack size (816g) than category default 1kg"
+    ]
+  },
+  {
+    "id": "unived",
+    "name": "Unived",
+    "product": "Pea Protein Chocolate",
+    "website": "https://unived.com/products/pea-protein-isolate-flavoured",
+    "price_inr": 2650,
+    "pack_g": 1150,
+    "price_per_kg": 2304,
+    "serving_g": 38.33,
+    "protein_g": 25.0,
+    "protein_source": "Pea Protein Isolate (85%)",
+    "sweetener": "Steviol Glycosides (Stevia)",
+    "flavors": [
+      "Chocolate",
+      "Raw (Unflavoured)"
+    ],
+    "positioning": "Sports nutrition pea protein isolate with digestive enzymes for athletes",
+    "ingredient_count": 7,
+    "full_ingredients": [
+      "Pea Protein Isolate (85%)",
+      "Digestive Enzyme Blend (Alpha Galactosidase, Acid Protease, Neutral Protease, Glucoamylase, Phytase, Fungal Alpha Amylase)",
+      "Cocoa Powder",
+      "Natural Chocolate Flavour",
+      "Sea Salt",
+      "Natural Vanilla Flavour",
+      "Steviol Glycosides (INS 960)"
+    ],
+    "top_ingredients": [
+      "Pea Protein Isolate (85%)",
+      "Digestive Enzyme Blend",
+      "Cocoa Powder",
+      "Natural Chocolate Flavour",
+      "Sea Salt"
+    ],
+    "certifications": [],
+    "key_claims": [
+      "25g pea protein per serving",
+      "4.54g naturally-occurring BCAAs",
+      "Vegan",
+      "Hypoallergenic",
+      "Non-GMO",
+      "Sugar-free",
+      "Dairy-free",
+      "Gluten-free",
+      "Soy-free"
+    ],
+    "digestive_enzymes": true,
+    "probiotics": false,
+    "bcaa_claim": "4.54g BCAAs per serving",
+    "eaa_claim": null,
+    "added_vitamins": false,
+    "sugar_free": true,
+    "artificial_sweetener_free": false,
+    "cluster": "Clean Premium",
+    "strengths": [
+      "85% pea isolate concentration",
+      "Six-enzyme digestive blend named individually",
+      "Hypoallergenic / non-GMO positioning"
+    ],
+    "weaknesses": [
+      "No certifications publicly displayed on PDP",
+      "Only two flavour variants",
+      "Premium pricing with limited functional differentiation"
+    ]
+  },
+  {
+    "id": "superyou",
+    "name": "SuperYou",
+    "product": "Chocolate Fermented Yeast Protein 1kg",
+    "website": "https://superyou.in/products/chocolate-protein-powder",
+    "price_inr": 2249,
+    "pack_g": 1000,
+    "price_per_kg": 2249,
+    "serving_g": 35.2,
+    "protein_g": 24.0,
+    "protein_source": "Fermented Yeast Protein",
+    "sweetener": "Monk Fruit",
+    "flavors": [
+      "Chocolate",
+      "Cold Coffee",
+      "Vanilla",
+      "Unflavoured"
+    ],
+    "positioning": "Fermented yeast protein with whey-like PDCAAS 1.0 for gut-loving daily nutrition",
+    "ingredient_count": 7,
+    "full_ingredients": [
+      "Fermented Yeast Protein",
+      "Cocoa Powder",
+      "Natural Flavours",
+      "Chicory Root Fiber",
+      "Monk Fruit Powder",
+      "Natural Digestive Enzymes (Bromelain & Papain)",
+      "Probiotic Bacillus coagulans (1 Billion CFU per serve)"
+    ],
+    "top_ingredients": [
+      "Fermented Yeast Protein",
+      "Cocoa Powder",
+      "Natural Flavours",
+      "Chicory Root Fiber",
+      "Monk Fruit Powder"
+    ],
+    "certifications": [
+      "FSSAI",
+      "GMP Certified",
+      "FDA",
+      "Food Safety",
+      "Heavy Metals Tested"
+    ],
+    "key_claims": [
+      "24g Protein per serving",
+      "4.89g BCAA",
+      "10.92g EAA",
+      "No Added Sugar",
+      "3g Fiber",
+      "PDCAAS 1.0",
+      "Naturally sweetened with monk fruit",
+      "Includes 1 Billion CFU Bacillus coagulans probiotic",
+      "No dairy soy or gluten"
+    ],
+    "digestive_enzymes": true,
+    "probiotics": true,
+    "bcaa_claim": "4.89g BCAA per serving",
+    "eaa_claim": "10.92g EAA per serving",
+    "added_vitamins": false,
+    "sugar_free": true,
+    "artificial_sweetener_free": true,
+    "cluster": "Functional Wellness",
+    "strengths": [
+      "Only brand using novel fermented yeast protein",
+      "Probiotic (Bacillus coagulans, 1B CFU) disclosed",
+      "PDCAAS 1.0 claim with EAA 10.92g disclosure"
+    ],
+    "weaknesses": [
+      "Yeast-based source unfamiliar to mainstream consumers",
+      "Mid-premium price with newer brand awareness"
+    ]
+  },
+  {
+    "id": "muscleblaze",
+    "name": "MuscleBlaze",
+    "product": "MuscleBlaze Plant Protein - Rich Chocolate 1kg",
+    "website": "https://www.muscleblaze.com/sv/muscleblaze-plant-protein/SP-103284",
+    "price_inr": 2129,
+    "pack_g": 1000,
+    "price_per_kg": 2129,
+    "serving_g": 36.4,
+    "protein_g": 24.0,
+    "protein_source": "Pea Protein + Pumpkin Seed Powder",
+    "sweetener": "Sucralose (INS 955)",
+    "flavors": [
+      "Rich Chocolate"
+    ],
+    "positioning": "Performance-focused vegan protein with digestive enzymes for fitness enthusiasts",
+    "ingredient_count": 15,
+    "full_ingredients": [
+      "Pea Protein",
+      "Cocoa Powder",
+      "Medium Chain Triglycerides Powder 80%",
+      "Natural and Nature Identical Flavouring Substances",
+      "Sodium Chloride",
+      "Pumpkin Seed Powder",
+      "Green Tea Extract 50%",
+      "Stabilizer (INS 412)",
+      "Anticaking Agent (INS 551)",
+      "Sweetener (INS 955)",
+      "Digestive Enzyme Blend (Bromelain & Papain)",
+      "L-Ascorbic Acid",
+      "DL-Alpha Tocopheryl Acetate",
+      "Anti-Foaming Agent (INS 900a)",
+      "Cyanocobalamin"
+    ],
+    "top_ingredients": [
+      "Pea Protein",
+      "Cocoa Powder",
+      "Medium Chain Triglycerides Powder 80%",
+      "Natural and Nature Identical Flavouring Substances",
+      "Sodium Chloride"
+    ],
+    "certifications": [],
+    "key_claims": [
+      "24g Protein",
+      "4.15g BCAA",
+      "9.36g EAA",
+      "4.07g Glutamic acid",
+      "No Added Sugars",
+      "66% protein per serving"
+    ],
+    "digestive_enzymes": true,
+    "probiotics": false,
+    "bcaa_claim": "4.15g BCAA per serving",
+    "eaa_claim": "9.36g EAA per serving",
+    "added_vitamins": true,
+    "sugar_free": true,
+    "artificial_sweetener_free": false,
+    "cluster": "Performance",
+    "strengths": [
+      "Highest ingredient transparency on BCAA/EAA numbers",
+      "Built-in distribution via HealthKart",
+      "Added vitamins (C, E, B12)"
+    ],
+    "weaknesses": [
+      "15 ingredients including 4 INS-coded additives",
+      "Uses sucralose — disqualified from clean-label conversation",
+      "Only one flavour variant"
+    ]
+  },
+  {
+    "id": "cosmix",
+    "name": "Cosmix",
+    "product": "No-Nonsense Plant Protein - Indonesian Cacao 1kg",
+    "website": "https://cosmix.in/products/real-indonesian-cacao",
+    "price_inr": 1994,
+    "pack_g": 1000,
+    "price_per_kg": 1994,
+    "serving_g": 38.0,
+    "protein_g": 23.4,
+    "protein_source": "Pea Protein + Brown Rice Protein",
+    "sweetener": "Monk Fruit",
+    "flavors": [
+      "Indonesian Cacao",
+      "Kerala Vanilla Bean",
+      "Chikmagalur Mocha",
+      "Ratnagiri Mango",
+      "Pina Colada",
+      "Chilli Guava",
+      "Coconut Peppermint",
+      "Malnad Arabica Coffee",
+      "Classic Unflavoured",
+      "Mint Cacao",
+      "Cocoa Beet",
+      "Japanese Ceremonial Matcha"
+    ],
+    "positioning": "Gut-friendly plant protein with proprietary digestive herb blend, clean real ingredients",
+    "ingredient_count": 7,
+    "full_ingredients": [
+      "Pea Protein Isolate",
+      "Rice Protein Isolate",
+      "Coconut Milk Powder",
+      "Digestive Herb Blend (Ginger, Fennel, Cumin, Fenugreek)",
+      "Indonesian Cacao & Cocoa Blend",
+      "Kerala Vanilla Bean Powder",
+      "Monk Fruit"
+    ],
+    "top_ingredients": [
+      "Pea Protein Isolate",
+      "Rice Protein Isolate",
+      "Coconut Milk Powder",
+      "Digestive Herb Blend (Ginger Fennel Cumin Fenugreek)",
+      "Indonesian Cacao & Cocoa Blend"
+    ],
+    "certifications": [
+      "GMP Certified",
+      "HACCP Certified",
+      "USFDA Certified",
+      "FSSAI Certified"
+    ],
+    "key_claims": [
+      "24g protein per serving",
+      "All 9 essential amino acids",
+      "Gut-friendly",
+      "No lactose gluten or meat-derived ingredients",
+      "4g BCAA per serving",
+      "Cleanest and most gut-friendly"
+    ],
+    "digestive_enzymes": false,
+    "probiotics": false,
+    "bcaa_claim": "4g BCAA per serving",
+    "eaa_claim": null,
+    "added_vitamins": false,
+    "sugar_free": true,
+    "artificial_sweetener_free": true,
+    "cluster": "Functional Wellness",
+    "strengths": [
+      "12 flavours — broadest range in category",
+      "Strong gut-health positioning via herb blend",
+      "Four certifications displayed (USFDA, HACCP, GMP, FSSAI)"
+    ],
+    "weaknesses": [
+      "No digestive enzymes (only herbs)",
+      "Sweetener type ambiguous on PDP",
+      "Sits in a crowded mid-premium tier"
+    ]
+  },
+  {
+    "id": "fast-up",
+    "name": "Fast&Up",
+    "product": "Plant Protein - Rich Chocolate 1kg",
+    "website": "https://in.fastandup.com/products/plant-protein-rich-chocolate-1kg",
+    "price_inr": 1869,
+    "pack_g": 1000,
+    "price_per_kg": 1869,
+    "serving_g": 37.0,
+    "protein_g": 26.0,
+    "protein_source": "Pea Protein Isolate + Brown Rice Protein",
+    "sweetener": "Sucralose (INS 955)",
+    "flavors": [
+      "Rich Chocolate",
+      "Alphonso Mango",
+      "Cookies & Cream",
+      "Strawberry Blast",
+      "Kesar Kulfi"
+    ],
+    "positioning": "Informed Choice certified vegan protein for athletes, awarded Best Vegan Protein by PETA",
+    "ingredient_count": 10,
+    "full_ingredients": [
+      "Pea protein isolate",
+      "Cocoa powder",
+      "Brown rice protein",
+      "Nature Identical flavours",
+      "Stabilizer (INS 1400)",
+      "Bitter Masker flavour (Stabilizer INS 1400, Nature Identical flavours)",
+      "Pepzyme Pro (Protease and Probiotics - Bacillus coagulans, Bacillus subtilis, Bacillus clausii)",
+      "Food colour (INS 150d)",
+      "Sweetener (INS 955)",
+      "Hemiseb (Hemicellulase)"
+    ],
+    "top_ingredients": [
+      "Pea protein isolate",
+      "Cocoa powder",
+      "Brown rice protein",
+      "Nature Identical flavours",
+      "Stabilizer (INS 1400)"
+    ],
+    "certifications": [
+      "Informed Choice Certified",
+      "PETA Approved (Best Vegan Protein award)"
+    ],
+    "key_claims": [
+      "26g protein per serving",
+      "Best Vegan Protein by PETA",
+      "Informed Choice Certified",
+      "No Added Sugars",
+      "Added Pepzyme Pro for absorption",
+      "Light & Gut-friendly",
+      "No Bloating"
+    ],
+    "digestive_enzymes": true,
+    "probiotics": true,
+    "bcaa_claim": "4.6g BCAAs per serving",
+    "eaa_claim": null,
+    "added_vitamins": false,
+    "sugar_free": true,
+    "artificial_sweetener_free": false,
+    "cluster": "Performance",
+    "strengths": [
+      "Informed Choice certified and PETA Best Vegan Protein award",
+      "Named probiotic strains (3 Bacillus species)",
+      "Highest protein/scoop (26g) in clean-label space"
+    ],
+    "weaknesses": [
+      "Uses sucralose despite performance/clean positioning",
+      "Contains food colour and synthetic stabilisers",
+      "Higher ingredient count (10)"
+    ]
+  },
+  {
+    "id": "oziva",
+    "name": "Oziva",
+    "product": "Bioactive Plant Protein (Chocolate) 1kg",
+    "website": "https://www.oziva.in/products/oziva-bioactive-plant-protein-with-25g-vegan-protein-5-5-bcaas-100-rda-vitamins-minerals-ayurvedic-herbs-for-better-endurance-stamina-muscle-recovery-1-kg",
+    "price_inr": 1799,
+    "pack_g": 1000,
+    "price_per_kg": 1799,
+    "serving_g": 36.0,
+    "protein_g": 25.0,
+    "protein_source": "Pea Protein Isolate + Brown Rice + Mung Bean",
+    "sweetener": "Stevia leaf extract",
+    "flavors": [
+      "Chocolate",
+      "Mango Delight",
+      "Strawberry",
+      "Malabar Vanilla"
+    ],
+    "positioning": "Bioactive plant protein with Ayurvedic herbs and vitamins for muscle recovery",
+    "ingredient_count": 10,
+    "full_ingredients": [
+      "Pea Protein Isolate",
+      "Cocoa Powder",
+      "Natural & Nature-Identical Flavouring substances (Chocolate & others)",
+      "Fructo Oligosaccharide",
+      "Licorice (Glycyrrhiza Glabra) Extract (0.61%)",
+      "Turmeric (Curcuma Longa) Extract (0.50%)",
+      "Xanthan Gum (Stabiliser INS 415)",
+      "Natural Sweetener (Stevia INS 960)",
+      "MDZen-Pro (Protease) (0.18%)",
+      "Ginger (Zingiber Officinale) Extract (0.17%)"
+    ],
+    "top_ingredients": [
+      "Pea Protein Isolate",
+      "Cocoa Powder",
+      "Natural & Nature-Identical Flavouring substances",
+      "Fructo Oligosaccharide",
+      "Licorice Extract"
+    ],
+    "certifications": [
+      "FSSAI",
+      "GMP Certified",
+      "Food Safety System"
+    ],
+    "key_claims": [
+      "25g Protein",
+      "5.5g BCAA per serving",
+      "9.34g EAA per serving",
+      "Ayurvedic Herbs",
+      "Faster Absorption & Better Digestion",
+      "No added sugar",
+      "No artificial sweeteners"
+    ],
+    "digestive_enzymes": true,
+    "probiotics": false,
+    "bcaa_claim": "5.50g BCAA per serving",
+    "eaa_claim": "9.34g EAA per serving",
+    "added_vitamins": false,
+    "sugar_free": true,
+    "artificial_sweetener_free": true,
+    "cluster": "Functional Wellness",
+    "strengths": [
+      "Women-aligned brand framing and Ayurvedic positioning",
+      "Confirmed EAA (9.34g) and BCAA (5.5g) disclosure",
+      "Mid-premium pricing with functional claims"
+    ],
+    "weaknesses": [
+      "Marketing claims (vitamins, multi-protein) not reflected in actual ingredient panel",
+      "Pea-isolate only despite multi-source marketing copy"
+    ]
+  },
+  {
+    "id": "only-what-s-needed",
+    "name": "Only What's Needed",
+    "product": "24g Plant Protein Powder - Coffee 1kg",
+    "website": "https://onlywhatsneeded.in/product/plant-coffee-1kg",
+    "price_inr": 1399,
+    "pack_g": 1000,
+    "price_per_kg": 1399,
+    "serving_g": 33.0,
+    "protein_g": 24.0,
+    "protein_source": "Pea Protein Isolate + Brown Rice Protein Isolate",
+    "sweetener": "Stevia",
+    "flavors": [
+      "Coffee"
+    ],
+    "positioning": "Transparent, lab-tested clean protein with just four ingredients and no fillers",
+    "ingredient_count": 4,
+    "full_ingredients": [
+      "Pea Protein Isolate",
+      "Brown Rice Protein Isolate",
+      "Coffee Powder",
+      "Stevia"
+    ],
+    "top_ingredients": [
+      "Pea Protein Isolate",
+      "Brown Rice Protein Isolate",
+      "Coffee Powder",
+      "Stevia"
+    ],
+    "certifications": [],
+    "key_claims": [
+      "24g protein per serving",
+      "100% plant-based",
+      "No artificial or natural flavours",
+      "No artificial sweeteners",
+      "No preservatives",
+      "No colours",
+      "No digestive enzymes or fillers",
+      "All 9 essential amino acids",
+      "No amino spiking",
+      "8 third-party tests per batch"
+    ],
+    "digestive_enzymes": false,
+    "probiotics": false,
+    "bcaa_claim": null,
+    "eaa_claim": null,
+    "added_vitamins": false,
+    "sugar_free": false,
+    "artificial_sweetener_free": true,
+    "cluster": "Minimalist",
+    "strengths": [
+      "Radical 4-ingredient minimalism",
+      "8-parameter per-batch third-party testing",
+      "Lowest price/kg tied with Yogabar"
+    ],
+    "weaknesses": [
+      "Only one flavour (Coffee)",
+      "No digestive support whatsoever",
+      "Low brand awareness"
+    ]
+  },
+  {
+    "id": "yogabar",
+    "name": "Yogabar",
+    "product": "ProClean Plant Protein with Monk Fruit (Chocolate) 500g",
+    "website": "https://www.yogabars.in/products/proclean-plantprotein-chocolate",
+    "price_inr": 699,
+    "pack_g": 500,
+    "price_per_kg": 1398,
+    "serving_g": 38.5,
+    "protein_g": 25.0,
+    "protein_source": "Pea Protein + Brown Rice Protein",
+    "sweetener": "Monk Fruit",
+    "flavors": [
+      "Chocolate",
+      "Coffee",
+      "Unflavoured"
+    ],
+    "positioning": "Clean, lightest plant protein sweetened with monk fruit for easy digestion",
+    "ingredient_count": 8,
+    "full_ingredients": [
+      "Protein Isolate Blend (Pea Protein & Rice Protein)",
+      "Cocoa Powder 14%",
+      "Coconut Milk Powder",
+      "Monk Fruit <1%",
+      "Natural Flavor & Flavoring Substances",
+      "Himalayan Pink Salt",
+      "Thickener (Xanthan Gum, Acacia Gum)",
+      "Digestive Herb Blend 0.04% (Ginger, Fennel, Cumin, Fenugreek)"
+    ],
+    "top_ingredients": [
+      "Protein Isolate Blend (Pea Protein & Rice Protein)",
+      "Cocoa Powder 14%",
+      "Coconut Milk Powder",
+      "Monk Fruit",
+      "Natural Flavor & Flavoring Substances"
+    ],
+    "certifications": [],
+    "key_claims": [
+      "25g protein per scoop",
+      "4.6g BCAA per serving",
+      "10.0g EAA per serving",
+      "No added sugar",
+      "Sweetened with monk fruit",
+      "Cleanest Protein Source",
+      "Enriched With Herb Blend",
+      "No adulteration",
+      "Insane quality control"
+    ],
+    "digestive_enzymes": false,
+    "probiotics": false,
+    "bcaa_claim": "4.6g BCAA per serving",
+    "eaa_claim": "10.0g EAA per serving",
+    "added_vitamins": false,
+    "sugar_free": true,
+    "artificial_sweetener_free": true,
+    "cluster": "Value",
+    "strengths": [
+      "Value pricing (₹1,398/kg) with clean-label profile",
+      "Monk fruit sweetened",
+      "ITC parent distribution"
+    ],
+    "weaknesses": [
+      "No digestive enzymes (herb blend only, 0.04%)",
+      "No certifications publicly displayed",
+      "Frequently sold out on official channels"
+    ]
+  }
+]
